@@ -1,0 +1,23 @@
+<mvc:View controllerName="logaligroup.projectfiori.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <FlexBox id="fbMain" direction="Column" alignItems="Center" justifyContent="Center" fitContainer="true">
+                <core:Icon id="icoTruck" src="sap-icon://shipping-status" size="5rem" color="#0a6ed1" class="sapUiMediumMarginBottom"/>
+                <Title id="ttlMain" text="El camino a producción" titleStyle="H1"/>
+                <Text id="txtSub" text="Logali Group · Máster SAP BTP · Bloque VIII" class="sapUiTinyMarginTop sapUiMediumMarginBottom"/>
+                <HBox id="hbPath" alignItems="Center" class="sapUiMediumMarginBottom">
+                    <ObjectStatus id="osDev" text="Development" state="Information" icon="sap-icon://wrench" class="sapMObjectStatusLarge"/>
+                    <core:Icon id="icoA1" src="sap-icon://arrow-right" class="sapUiSmallMarginBeginEnd"/>
+                    <ObjectStatus id="osQua" text="Quality" state="Warning" icon="sap-icon://lab" class="sapMObjectStatusLarge"/>
+                    <core:Icon id="icoA2" src="sap-icon://arrow-right" class="sapUiSmallMarginBeginEnd"/>
+                    <ObjectStatus id="osPro" text="Production" state="Success" icon="sap-icon://locked" class="sapMObjectStatusLarge"/>
+                </HBox>
+                <MessageStrip id="msTransport" text="Un solo paquete .mtar — el mismo en los tres entornos, desplegado por SAP Cloud Transport Management." type="Success" showIcon="true" class="sapUiSmallMarginTop"/>
+                <MessageStrip id="msCicd" text="Construido y entregado por la línea de CI/CD: del push del desarrollador a la cola de transporte, sin manos." type="Information" showIcon="true" class="sapUiTinyMarginTop"/>
+            </FlexBox>
+        </content>
+    </Page>
+</mvc:View>
